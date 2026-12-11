@@ -1,0 +1,307 @@
+    1  ls
+    2  mkdir devops
+    3  cd devops
+    4  mkdir week1
+    5  cd week1
+    6  pwd
+    7  nano hellow.sh
+    8  chmod +x hellow.sh
+    9  ./hellow.sh
+   10  ls -l
+   11  cd
+   12  cd devops
+   13  cd week1
+   14  git clone https://github.com/moab7860/devopsWeek1.git
+   15  ls
+   16  mv hellow.sh devopsWeek1/
+   17  2
+   18  mv hellow.sh devopsWeek1/
+   19  ls
+   20  cd devopsWeek1
+   21  ls
+   22  git status
+   23  git add hello.sh
+   24  git add hellow.sh
+   25  git status
+   26  git commit -m "Added week1 hello script"
+   27  git push origin main
+   28  Show more lines
+   29  git config --global user.name "Muhammad Abubaker"
+   30  git config --global user.email "X00219599@mytudublin.ie"
+   31  git config --global --list
+   32  git add hellow.sh
+   33  git status
+   34  git commit -m "Added week1 hello script"
+   35  git branch
+   36  git push -u origin main
+   37  Show more lines
+   38  git push -u origin main
+   39  nano hellow.sh
+   40  ./hellow.sh
+   41  git status
+   42  git add hellow.sh
+   43  git commit -m "Updated hello message"
+   44  git push
+   45  cd devops
+   46  mkdir week2
+   47  cd week2
+   48  git clone https://github.com/moab7860/devopsWeek1.git
+   49  cd devopsWeek1
+   50  git branch
+   51  nano hello.sh
+   52  git status
+   53  git add hello.sh
+   54  git commit -m "Addded Version 3"
+   55  git push origin main
+   56  git log --oneline
+   57  git tag ver3 bbaf476
+   58  2
+   59  git tag ver2 75345e9
+   60  3
+   61  git tag ver1 9c72d89
+   62  Show more lines
+   63  git tag ver3 bbaf476
+   64  2
+   65  git tag ver3 bbaf476
+   66  git log --oneline
+   67  git tag
+   68  git push origin --tags
+   69  cd .
+   70  cd
+   71  cd /devops/week2
+   72  cd devops
+   73  cd week2
+   74  mkdir week2tag
+   75  cd week2tag
+   76  git clone https://github.com/moab7860/devopsWeek1.git
+   77  cd devopsWeek1
+   78  git fetch --all --tag
+   79  git tag
+   80  2
+   81  git tag
+   82  git checkout tags/ver1 -b tag-test
+   83  git branch
+   84  `
+   85  nano hello.sh
+   86  nano hellow.sh
+   87  git add .
+   88  git commit -m "Updated hello in tag-test branch"
+   89  git push -u origin tag-test
+   90  git brand -a
+   91  git branch -a
+   92  git tag
+   93  cd
+   94  sd
+   95  cd devopsWeekl
+   96  cd devopsweel1
+   97  cd devopsweek1
+   98  cd devopsWeek1
+   99  cd devops
+  100  cd devopsWeek1
+  101  cd week2
+  102  cd devopsWeek1
+  103  git checkout main
+  104  git pull origin main
+  105  git checkout -b CR101
+  106  nano cr101.sh
+  107  chmod +x cr101.sh
+  108  git add cr101.sh
+  109  git commit -m "Added CR101 file"
+  110  git push -u origin CR101
+  111  git checkout main
+  112  git checkout -b CR102
+  113  nano cr102.sh
+  114  chmod +x cr102.sh
+  115  git add cr102.sh
+  116  git commit -m "Added CR102 file"
+  117  git push -u origin CR102
+  118  git checkout main
+  119  git pull origin main
+  120  git merge CR102
+  121  git push origin main
+  122  git push origin --delete CR102
+  123  git branch -d CR102
+  124  git branch -a
+  125  ls
+  126  git branch -a
+  127  ls
+  128  cd devops
+  129  ls
+  130  cd ~/devops/week1
+  131  git branch -a
+  132  cd ~/devops/week1
+  133  ls -la
+  134  cd
+  135  cd ~/devops/week1/devopsWeek1
+  136  ``
+  137  git status
+  138  git checkout -b CR10
+  139  git branch
+  140  git checkout main
+  141  git branch -d CR10
+  142  git checkout -b CR101
+  143  ls
+  144  echo 'print("This is cr101")' > cr101.py
+  145  git add cr101.py
+  146  git commit -m "Added CR101 file"
+  147  git push -u origin CR101
+  148  git remote -v
+  149  git branch
+  150  git config --list
+  151  2
+  152  git log --oneline -1
+  153  ``
+  154  git push -u origin CR101
+  155  git remote -v
+  156  git push -u origin CR101
+  157  git remote show origin
+  158  git push -u origin CR101
+  159  git checkout main
+  160  git checkout -b CR102
+  161  echo 'print("This is cr102")' > cr102.py
+  162  git add cr102.py
+  163  git commit -m "Added CR102 file"
+  164  git push -u origin CR102
+  165  ``
+  166  git branch -a
+  167  git fetch --all
+  168  git branch -a
+  169  git checkout main
+  170  Show more lines
+  171  git checkout main
+  172  git pull origin main
+  173  git merge CR102
+  174  ``
+  175  git push origin main
+  176  git push origin --delete CR102
+  177  git branch -d CR102
+  178  git branch -a
+  179  cd 
+  180  cd devops
+  181  ls
+  182  mkdir week4
+  183  cd week4
+  184  git clone https://github.com/moab7860/devopsProj.git
+  185  cd devopsProj
+  186  pwd
+  187  ls
+  188  touch count1.sh count2.sh count3.sh count4.sh count5.sh count6.sh count7.sh count8.sh count9.sh count10.sh
+  189  ls
+  190  nano count10.sh
+  191  nano count9.sh
+  192  nano count8.sh
+  193  nano count7.sh
+  194  nano count6.sh
+  195  nano count10.sh
+  196  nano count9.sh
+  197  nano count8.sh
+  198  nano count7.sh
+  199  nano count6.sh
+  200  nano count5.sh
+  201  nano count4.sh
+  202  nano count3.sh
+  203  nano count2.sh
+  204  nano count1.sh
+  205  chmod +x *.sh
+  206  ``
+  207  bash count1.sh
+  208  git add .
+  209  git commit -m "Created count scripts"
+  210  git push -u origin main
+  211  nano count10.sh
+  212  git add count10.sh
+  213  git commit -m "Fixes #12 change count10 to TEN"
+  214  git push origin main
+  215  bash count1.sh
+  216  cd
+  217  ls
+  218  cd devops
+  219  ls
+  220  cd
+  221  ls
+  222  clear
+  223  git clone https://github.com/pearse1104/ca1supp.git
+  224  ls
+  225  cd devops
+  226  git clone https://github.com/pearse1104/ca1supp.git
+  227  ls
+  228  cd ca1supp
+  229  bash ca1supp.sh
+  230  cat supp.txt && ls
+  231  git remote set-url origin https://github.com/moab7860/devopsCA1suppQ1.git
+  232  git add .
+  233  git commit -m "First Upload"
+  234  git push -u origin main
+  235  history
+  236  cd ..
+  237  git clone https://github.com/moab7860/devopsca1suppq1.git
+  238  ls
+  239  cd ca1supp
+  240  ls
+  241  cd 
+  242  cd devops
+  243  cd devopsca1suppq1
+  244  ls
+  245  pwd
+  246  cd devops
+  247  cd
+  248  cd devops
+  249  cd ca1supp
+  250  cp ca1supp.sh supp.txt ~/devops/devopsCA1suppq1/
+  251  cp ca1supp/ca1supp.sh ca1supp/supp.txt devopsCA1suppQ1/
+  252  cp ca1supp.sh supp.txt ../devopsca1suppq1/
+  253  cd ../devopsca1suppq1
+  254  git add ca1supp.sh supp.txt
+  255  git commit -m "First Upload"
+  256* 
+  257  gh auth login -h github.com -p https -w
+  258  git push -u origin main
+  259  cd devops
+  260  cd
+  261  cd devops
+  262  git clone https://github.com/moab7860/devopsCA1suppQ2.git
+  263  cd devopsCA1suppQ2
+  264  cp ../ca1supp/ca1supp.sh .
+  265  bash ca1supp.sh
+  266  git add ca1supp.sh supp.txt
+  267  history
+  268  ssh-keygen -t ed25519 -C "moab7860@github.com"
+  269  cat ~/.ssh/id_ed25519.pub
+  270  ssh -T git@github.com
+  271  ls
+  272  clear
+  273  history
+  274  clear
+  275  cd
+  276  git clone https://github.com/pearse1104/DevOpsCA2q1
+  277  cd DevOpsCA2q1
+  278  ls -la
+  279  gh repo create DevOpsCA2q1
+  280  gh repo create DevOpsCA2q1 --public
+  281  mkdir -p .github/workflows/cicd.yml
+  282  mv cicd.yml .github/workflows/cicd.yml
+  283  cat .github/workflow/cicd.yml
+  284  cat .github/workflows/cicd.yml
+  285  ls
+  286  mv .github/workflows/cicd.yml/cicd.yml tmp/cicd.yml.bak
+  287  ls -la .github/workflows/cicd.yml
+  288  mv .github/workflows/cicd.yml/* /tmp/
+  289  rmdir .github/workflows/cicd.yml
+  290  mv /tmp/cicd.yml .github/workflows/cicd.yml
+  291  ls -la .github/workflows
+  292  cat .github/workflows/cicd.yml
+  293  nano cicd.yml
+  294  nano .github/workflows/cicd.yml
+  295  rm -f cicd.yml
+  296  nano .github/workflows/cicd.yml
+  297  git remote set-url origin git@github.com:moab7860/DevOpsCA2q1.git
+  298  git branch -M main
+  299  git add .
+  300  git commit -m "Fix cicd.yml workflow"
+  301  git push -u origin main
+  302  echo "" >> index.html
+  303  git add index.html
+  304  git commit -m "Add blank line to index.html"
+  305  git push origin main
+  306  whoami > Me.txt
+  307  history > History.txt
